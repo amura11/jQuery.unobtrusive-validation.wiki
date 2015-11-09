@@ -1,14 +1,14 @@
-# Attribute
+# Setup
 C# | HTML
 --- | --- 
 [`CreditCard`](https://msdn.microsoft.com/en-us/library/system.componentmodel.dataannotations.creditcardattribute(v=vs.110).aspx) | `data-val-creditcard`
 
-# Parameters
+## Parameters
 Type | C# | HTML | Remarks
 --- | --- | --- | ---
 String | `ErrorMessage=` | `data-val-creditcard` | The message to be displayed if the field is invalid
 
-#Returned Configuration
+#Resulting Configuration
 ```javascript
 creditcard: {
   message: <data-val-creditcard>,
