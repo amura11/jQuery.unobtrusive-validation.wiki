@@ -8,7 +8,7 @@ Type | C# | HTML | Remarks
 String | `ErrorMessage=` | `data-val-length` | The message to be displayed if the field is invalid
 Number | `maximumLength` | `data-val-length-max` | The maximum length of the field being tested
 
-#Generic Configuration
+#Resulting Configuration
 ```javascript
 length: {
   message: <data-val-length>,
