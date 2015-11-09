@@ -9,22 +9,22 @@ For example, an adaptor for the [jQuery Validate](http://jqueryvalidation.org/) 
 
 For a more in depth example, see [[How it Works|How it Works]]
 
-#Why bother?
+# Why bother?
 The ASP.NET MVC Framework a great framework and plays well with Bootstrap. However, trying to use a different front end framework becomes difficult, especially when it comes to validation. The biggest issue comes from frameworks that provide their own validation plugin.
 
 This library intends to broaden the diversity of ASP.NET MVC Web Applications through providing a framework that can bridge the gap between ASP.NET Data Validation and JavaScript validation plugins. Ultimately making it easier for developers to use other validation plugins and front end frameworks in their ASP.NET MVC Web Applications.
 
-#Road Map
+# Road Map
 ## Present
 Currently this project is in it's infant stages and a lot of decisions are still being made. The current goals are:
 1. Finalize the core library functionality for creating the standard configuration and calling adaptors
 2. Finalize the way an adaptor is added to the system
 3. Solidify the structure of the adaptors in such a way that only a minimal amount of code is needed to create a new adaptor
-##Future
+## Future
 1. Create an automated build system to generate complete and minified JS files for each adaptor and a single master JS file with all adaptors included
 2. Create a fully functional adaptor for jQuery Validate and Semantic UI
 3. Create a *useful* guide to building a custom adaptor
-##End Goal
+## End Goal
 The ultimate goals are:
 1. To provide a simple framework for creating adaptors for any validation plugin
 2. To have a set of common adaptors that can be used for the most common plugins of that time, written by the community
