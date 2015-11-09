@@ -3,4 +3,4 @@ Below is a list of validation types that can be found in the [System.ComponentMo
 When creating a new adaptor it should be capable of generating configurations for each.
 
 # Validation Types
-* Credit Card
+* [[Credit Card|Credit Card Validation]]
