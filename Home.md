@@ -1,5 +1,3 @@
-Welcome to the jQuery Unobtrusive Validation plugin Wiki!
-
 # What is it?
 The jQuery Unobtrusive Validation plugin is a JavaScript library written to provide unobtrusive validation setup for ASP.NET MVC Web Applications. The library is similar to the [jquery-validation-unobtrusive](https://github.com/aspnet/jquery-validation-unobtrusive) library in that it parses data attributes created by the ASP.NET MVC Framework. Where this library differs is that it is not coupled to any specific validation plugin.
 
