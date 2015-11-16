@@ -4,17 +4,19 @@ An adaptor should be capable of generating a plugin specific configuration for e
 
 # Validation Types
 ## String Validation
-* [[Regular Expression|Regular Expression Validation]]
 * [[Length|String Length Validation]]
 * [[Maximum Length|Maximum String Length Validation]]
 * [[Minimum Length|Minimum String Length Validation]]
+* [[Regular Expression|Regular Expression Validation]]
 
 ## Numeric Validation
 * [[Range|Range Validation]]
-* [[Min|Min Validation]]
-* [[Max|Max Validation]]
 
 ## Misc. Validation
 * [[Credit Card|Credit Card Validation]]
 * [[Email Address|Email Address Validation]]
+* [[Equal To|Equal To Validation]]
+* [[File Extension|File Extension Validation]]
+* [[Phone Number|Phone Number Validation]]
 * [[Required|Required Validation]]
+* [[URL|URL Validation]]
