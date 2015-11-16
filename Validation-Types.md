@@ -3,20 +3,15 @@ Below is a list of common validation types that generate client side validation 
 An adaptor should be capable of generating a plugin specific configuration for each of the validation types below.
 
 # Validation Types
-## String Validation
-* [[Length|String Length Validation]]
-* [[Maximum Length|Maximum String Length Validation]]
-* [[Minimum Length|Minimum String Length Validation]]
-* [[Regular Expression|Regular Expression Validation]]
-
-## Numeric Validation
-* [[Range|Range Validation]]
-
-## Misc. Validation
 * [[Credit Card|Credit Card Validation]]
 * [[Email Address|Email Address Validation]]
 * [[Equal To|Equal To Validation]]
 * [[File Extension|File Extension Validation]]
+* [[Maximum Length|Maximum String Length Validation]]
+* [[Minimum Length|Minimum String Length Validation]]
+* [[Numeric Range|Range Validation]]
 * [[Phone Number|Phone Number Validation]]
+* [[Regular Expression|Regular Expression Validation]]
 * [[Required|Required Validation]]
-* [[URL|URL Validation]]
+* [[String Length|String Length Validation]]
+* [[Url|URL Validation]]
