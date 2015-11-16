@@ -1,5 +1,7 @@
 * [[Home|Home]]
 * [[Documentation|Documentation]]
+  * [[Adaptors|Adaptors]]
+  * [[Attribute Parsing Engine|Attribute Parsing Engine]]
   * [[Validation Types|Validation Types]]
     * [[Credit Card|Credit Card Validation]]
     * [[Email Address|Email Address Validation]]
