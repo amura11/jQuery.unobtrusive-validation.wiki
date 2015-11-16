@@ -8,7 +8,7 @@
     * [[Semantic UI|Smeantic UI]]
   * [[Creating an Adaptor|Creating an Adaptor]]
 * [[References|References]]
-  * [[Validation Types|Validation Types]]
+  * [[.NET Validation Types|.NET Validation Types]]
     * [[Credit Card|Credit Card Validation]]
     * [[Email Address|Email Address Validation]]
     * [[Equal To|Equal To Validation]]
