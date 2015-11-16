@@ -11,7 +11,7 @@ String | `otherProperty` | `data-val-equalto-other` | The other field to be comp
 
 #Resulting Configuration
 ```javascript
-email: {
+equalto: {
   message: <data-equalto-email>,
   parameters: {
 	other: <data-val-equalto-other>
