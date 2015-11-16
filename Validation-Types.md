@@ -1,6 +1,6 @@
-Below is a list of validation types that can be found in the [System.ComponentModel.DataAnnotations](https://msdn.microsoft.com/en-us/library/system.componentmodel.dataannotations(v=vs.110).aspx) namespace. Not all `DataAnnotations` create client side attributes, the ones listed below are available in a default ASP.NET MVC Web Application and create client side attributes. 
+Below is a list of common validation types that generate client side validation data attributes found in the [System.ComponentModel.DataAnnotations](https://msdn.microsoft.com/en-us/library/system.componentmodel.dataannotations(v=vs.110).aspx) namespace.
 
-When creating a new adaptor it should be capable of generating configurations for each.
+An adaptor should be capable of generating a plugin specific configuration for each of the validation types below.
 
 # Validation Types
 ## String Validation
@@ -16,3 +16,5 @@ When creating a new adaptor it should be capable of generating configurations fo
 
 ## Misc. Validation
 * [[Credit Card|Credit Card Validation]]
+* [[Email Address|Email Address Validation]]
+* [[Required|Required Validation]]
