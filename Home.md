@@ -30,3 +30,4 @@ The ultimate goals are:
 
 1. To provide a simple framework for creating adaptors for any validation plugin
 2. To have a set of common adaptors that can be used for the most common plugins of that time, written by the community
+3. To provide comprehensive documentation for both the ASP.NET MVC Framework validation and the jQuery Unobtrusive Validation library
