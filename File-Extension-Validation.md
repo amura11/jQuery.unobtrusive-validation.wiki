@@ -7,7 +7,7 @@ C# | HTML
 Type | C# | HTML | Remarks
 --- | --- | --- | ---
 String | `ErrorMessage=` | `data-val-extension` | The message to be displayed if the field is invalid
-String | `otherProperty` | `data-val-extension-extension` | A comma seperated list of extensions the filed accepts. Eg. `foo,bar,baz`
+String | `Extensions=` | `data-val-extension-extension` | A comma seperated list of extensions the filed accepts. Eg. `foo,bar,baz`
 
 #Resulting Configuration
 ```javascript
